@@ -12,7 +12,7 @@ function WhyMinderyKidsSection() {
           enjoyable and effective.
         </p>
 
-        <div className="flex flex-wrap gap-4">
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {whyMinderyKids.map((item) => (
             <WhyMinderyCard key={item.title} {...item} />
           ))}
