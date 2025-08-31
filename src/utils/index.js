@@ -91,3 +91,24 @@ export const whyMinderyKids = [
       'Weekly tips, printable charts, and simple routines you can use at home or school.',
   },
 ];
+
+export const programCategories = [
+  {
+    title: 'Little Explorers (4-8)',
+    description:
+      'Short playful activities and stories to help children discover their inner calm while nurturing focus and imagination.',
+    tags: ['Quick Calm', 'Story Meditations', 'Creative Imagery'],
+  },
+  {
+    title: 'Brave Thinkers (9-12)',
+    description:
+      'Fun audio adventures and mindfulness practices that build confidence, resilience, and emotional awareness.',
+    tags: ['Focus Time', 'Emotional Balance', 'Body Relaxation'],
+  },
+  {
+    title: 'Calm & Curious (13-16)',
+    description:
+      'Guided practices that support teenagers through stress, improve emotional clarity, and encourage restful sleep.',
+    tags: ['Deep Relaxation', 'Sleep Stories', 'Self Reflection'],
+  },
+];

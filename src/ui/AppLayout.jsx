@@ -1,4 +1,4 @@
-import { Header, HeroSection, WhyMinderyKidsSection } from './';
+import { Header, HeroSection, ProgramSection, WhyMinderyKidsSection } from './';
 
 function AppLayout() {
   return (
@@ -6,6 +6,7 @@ function AppLayout() {
       <Header />
       <HeroSection />
       <WhyMinderyKidsSection />
+      <ProgramSection />
     </>
   );
 }

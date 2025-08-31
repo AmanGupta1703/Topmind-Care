@@ -6,6 +6,7 @@ import WhyMinderyCard from './components/WhyMinderyCard';
 import Header from './section/Header';
 import HeroSection from './section/HeroSection';
 import WhyMinderyKidsSection from './section/WhyMinderyKidsSection';
+import ProgramSection from './section/ProgramSection';
 
 export {
   AppLayout,
@@ -15,4 +16,5 @@ export {
   WhyMinderyCard,
   HeroSection,
   WhyMinderyKidsSection,
+  ProgramSection,
 };
