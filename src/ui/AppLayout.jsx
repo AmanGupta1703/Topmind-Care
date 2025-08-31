@@ -1,4 +1,5 @@
 import {
+  CompareTable,
   Feature,
   Header,
   HeroSection,
@@ -14,6 +15,7 @@ function AppLayout() {
       <WhyMinderyKidsSection />
       <ProgramSection />
       <Feature />
+      <CompareTable />
     </>
   );
 }

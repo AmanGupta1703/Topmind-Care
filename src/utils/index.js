@@ -143,3 +143,26 @@ export const features = [
     description: 'Personalized tracks for each child in the family.',
   },
 ];
+
+export const comparisonData = [
+  {
+    feature: 'Child-Friendly Guided Meditations',
+    mindery: '✅ Story-based, fun & short',
+    other: '❌ Generic adult content',
+  },
+  {
+    feature: 'Safe & Ad-Free Environment',
+    mindery: '✅ 100% secure for kids',
+    other: '❌ Ads & distractions',
+  },
+  {
+    feature: 'Age-Specific Programs',
+    mindery: '✅ Tailored for 4–14',
+    other: '❌ One-size-fits-all',
+  },
+  {
+    feature: 'Parent & Teacher Support',
+    mindery: '✅ Guides, printables, progress insights',
+    other: '❌ Limited or none',
+  },
+];
