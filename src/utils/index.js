@@ -70,3 +70,24 @@ export const exercises = [
     duration: '7 min',
   },
 ];
+
+export const whyMinderyKids = [
+  {
+    tag: 'Story Meditations',
+    title: 'Guided Adventures',
+    description:
+      'Short, age-wise journeys that help kids calm their bodies and name their feelings.',
+  },
+  {
+    tag: 'Anytime Calm',
+    title: 'Tools for Big Feelings',
+    description:
+      'Quick “reset” audios for anger, worry, pre-exam jitters, and bedtime battles.',
+  },
+  {
+    tag: 'Parent Hub',
+    title: 'Guides & Routines',
+    description:
+      'Weekly tips, printable charts, and simple routines you can use at home or school.',
+  },
+];

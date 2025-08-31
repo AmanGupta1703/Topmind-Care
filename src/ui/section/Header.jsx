@@ -1,5 +1,5 @@
-import { Button, NavItem } from './';
-import { navigation } from '../utils';
+import { Button, NavItem } from '..';
+import { navigation } from '../../utils';
 
 function Header() {
   return (
