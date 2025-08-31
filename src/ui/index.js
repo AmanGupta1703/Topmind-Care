@@ -9,6 +9,7 @@ import WhyMinderyKidsSection from './section/WhyMinderyKidsSection';
 import ProgramSection from './section/ProgramSection';
 import Feature from './section/Feature';
 import CompareTable from './section/CompareTable';
+import Pricing from './section/Pricing';
 
 export {
   AppLayout,
@@ -21,4 +22,5 @@ export {
   ProgramSection,
   Feature,
   CompareTable,
+  Pricing,
 };

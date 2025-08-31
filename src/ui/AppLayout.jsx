@@ -3,6 +3,7 @@ import {
   Feature,
   Header,
   HeroSection,
+  Pricing,
   ProgramSection,
   WhyMinderyKidsSection,
 } from './';
@@ -16,6 +17,7 @@ function AppLayout() {
       <ProgramSection />
       <Feature />
       <CompareTable />
+      <Pricing />
     </>
   );
 }
