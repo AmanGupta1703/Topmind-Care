@@ -7,6 +7,7 @@ import Header from './section/Header';
 import HeroSection from './section/HeroSection';
 import WhyMinderyKidsSection from './section/WhyMinderyKidsSection';
 import ProgramSection from './section/ProgramSection';
+import Feature from './section/Feature';
 
 export {
   AppLayout,
@@ -17,4 +18,5 @@ export {
   HeroSection,
   WhyMinderyKidsSection,
   ProgramSection,
+  Feature,
 };
