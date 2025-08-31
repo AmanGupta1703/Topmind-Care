@@ -25,3 +25,48 @@ export const navigation = [
     label: 'FAQ',
   },
 ];
+
+export const benefits = [
+  {
+    id: 1,
+    emoji: '🧠',
+    part1: 'Improves',
+    part2: 'Focus',
+  },
+  {
+    id: 2,
+    emoji: '😌',
+    part1: 'Reduces',
+    part2: 'Stress',
+  },
+  {
+    id: 3,
+    emoji: '💤',
+    part1: 'Better',
+    part2: 'Sleep',
+  },
+  {
+    id: 4,
+    emoji: '❤️',
+    part1: 'Builds',
+    part2: 'Empathy',
+  },
+];
+
+export const exercises = [
+  {
+    emoji: '🐉',
+    title: 'Dragon Breath',
+    duration: '3 min',
+  },
+  {
+    emoji: '🦋',
+    title: 'Butterfly Body Scan',
+    duration: '5 min',
+  },
+  {
+    emoji: '🌙',
+    title: 'Sleep Story: Star Boat',
+    duration: '7 min',
+  },
+];

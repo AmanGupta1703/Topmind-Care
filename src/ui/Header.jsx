@@ -1,4 +1,4 @@
-import { NavItem } from './';
+import { Button, NavItem } from './';
 import { navigation } from '../utils';
 
 function Header() {
@@ -20,11 +20,7 @@ function Header() {
             ))}
 
             <li>
-              <button
-                type="button"
-                className="inline-block cursor-pointer rounded-xl bg-indigo-500 px-4 py-2 text-sm font-medium tracking-wide text-indigo-50 capitalize transition-all duration-300 hover:ring-2 hover:ring-indigo-500 hover:ring-offset-2 focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:outline-none lg:px-4.5 lg:py-2.5">
-                Start free
-              </button>
+              <Button type="primary">Start free</Button>
             </li>
           </ul>
         </nav>

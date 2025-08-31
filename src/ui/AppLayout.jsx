@@ -1,9 +1,10 @@
-import { Header } from './';
+import { Header, HeroSection } from './';
 
 function AppLayout() {
   return (
     <>
       <Header />
+      <HeroSection />
     </>
   );
 }
