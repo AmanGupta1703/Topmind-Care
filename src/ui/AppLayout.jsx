@@ -5,6 +5,7 @@ import {
   HeroSection,
   Pricing,
   ProgramSection,
+  ResourceCenter,
   WhyMinderyKidsSection,
 } from './';
 
@@ -18,6 +19,7 @@ function AppLayout() {
       <Feature />
       <CompareTable />
       <Pricing />
+      <ResourceCenter />
     </>
   );
 }

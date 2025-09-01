@@ -29,7 +29,7 @@ export default Pricing;
 
 function PricingCard({ title, subtitle, price, features, buttonText }) {
   return (
-    <div className="flex w-xs flex-col justify-between rounded-2xl border border-stone-200 bg-white p-8 shadow-md transition hover:shadow-xl">
+    <div className="flex w-xs max-w-full flex-col justify-between rounded-2xl border border-stone-200 bg-white p-8 shadow-md transition hover:shadow-xl">
       {/* Header */}
       <div className="space-y-2 text-center">
         <h3 className="text-2xl font-bold text-stone-800">{title}</h3>

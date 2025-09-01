@@ -10,6 +10,7 @@ import ProgramSection from './section/ProgramSection';
 import Feature from './section/Feature';
 import CompareTable from './section/CompareTable';
 import Pricing from './section/Pricing';
+import ResourceCenter from './section/ResourceCenter';
 
 export {
   AppLayout,
@@ -23,4 +24,5 @@ export {
   Feature,
   CompareTable,
   Pricing,
+  ResourceCenter,
 };
