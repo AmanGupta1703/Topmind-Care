@@ -2,6 +2,7 @@ import AppLayout from './AppLayout';
 import NavItem from './components/NavItem';
 import Button from './components/Button';
 import WhyMinderyCard from './components/WhyMinderyCard';
+import TestimonialCard from './components/TestimonialCard';
 
 import Header from './section/Header';
 import HeroSection from './section/HeroSection';
@@ -11,6 +12,7 @@ import Feature from './section/Feature';
 import CompareTable from './section/CompareTable';
 import Pricing from './section/Pricing';
 import ResourceCenter from './section/ResourceCenter';
+import Testimonial from './section/Testimonial';
 
 export {
   AppLayout,
@@ -18,6 +20,7 @@ export {
   NavItem,
   Button,
   WhyMinderyCard,
+  TestimonialCard,
   HeroSection,
   WhyMinderyKidsSection,
   ProgramSection,
@@ -25,4 +28,5 @@ export {
   CompareTable,
   Pricing,
   ResourceCenter,
+  Testimonial,
 };

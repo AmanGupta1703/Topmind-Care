@@ -198,3 +198,24 @@ export const plans = [
     buttonText: 'Get Family Plan',
   },
 ];
+
+export const testimonials = [
+  {
+    rating: 5,
+    text: 'Bedtime is finally peaceful. My 6-year-old asks for the Star Boat story every night.',
+    author: 'Priya',
+    role: 'Mom of 6-year-old',
+  },
+  {
+    rating: 5,
+    text: 'The 5-minute ‘reset’ before homework has been a game changer for focus.',
+    author: 'Ravi',
+    role: 'Dad of 10-year-old',
+  },
+  {
+    rating: 5,
+    text: 'Our class uses the breathing games after lunch. Kids come back calm and ready.',
+    author: 'Anika',
+    role: 'Grade 4 Teacher',
+  },
+];
