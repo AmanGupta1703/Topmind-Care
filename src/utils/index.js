@@ -219,3 +219,26 @@ export const testimonials = [
     role: 'Grade 4 Teacher',
   },
 ];
+
+export const faqs = [
+  {
+    question: 'What ages is this for?',
+    answer:
+      'Designed for children ages 4–12, though older kids may also enjoy the stories and exercises.',
+  },
+  {
+    question: 'How long are the sessions?',
+    answer:
+      'Most sessions are 5–10 minutes, making them easy to fit into daily routines like bedtime or study breaks.',
+  },
+  {
+    question: 'Is it safe and ad-free?',
+    answer:
+      'Yes. We designed this for children. No external ads, clear privacy options, and parent controls.',
+  },
+  {
+    question: 'Can schools use it?',
+    answer:
+      'Absolutely! Teachers can use it in classrooms for group activities, mindfulness breaks, or calming transitions.',
+  },
+];
