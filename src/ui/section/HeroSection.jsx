@@ -19,7 +19,7 @@ function HeroSection() {
             experts.
           </p>
 
-          <div className="mt-4 flex items-center space-x-3 md:space-x-5 lg:mt-6">
+          <div className="mt-4 flex flex-wrap items-center gap-3 md:gap-5 lg:mt-6">
             <Button type="primary">Start free trial</Button>
             <Button type="secondary">Explore programs</Button>
           </div>

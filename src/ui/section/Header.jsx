@@ -14,7 +14,7 @@ function Header() {
         </span>
 
         <nav>
-          <ul className="flex flex-wrap items-center space-x-4 lg:space-x-6">
+          <ul className="flex flex-wrap items-center gap-4 lg:gap-6">
             {navigation.map((item) => (
               <NavItem key={item.id} {...item} />
             ))}
