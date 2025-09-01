@@ -15,6 +15,7 @@ import Pricing from './section/Pricing';
 import ResourceCenter from './section/ResourceCenter';
 import Testimonial from './section/Testimonial';
 import FAQ from './section/FAQ';
+import Footer from './section/Footer';
 
 export {
   AppLayout,
@@ -33,4 +34,5 @@ export {
   ResourceCenter,
   Testimonial,
   FAQ,
+  Footer,
 };

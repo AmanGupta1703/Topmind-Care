@@ -242,3 +242,29 @@ export const faqs = [
       'Absolutely! Teachers can use it in classrooms for group activities, mindfulness breaks, or calming transitions.',
   },
 ];
+
+export const contactNav = [
+  {
+    id: 1,
+    label: 'instagram',
+    href: '#',
+  },
+  {
+    id: 2,
+    label: 'youtube',
+    href: '#',
+  },
+  {
+    id: 3,
+    label: 'X',
+    href: '#',
+  },
+];
+
+export const legalNav = [
+  {
+    id: 1,
+    label: 'Privacy Terms',
+    href: '#',
+  },
+];

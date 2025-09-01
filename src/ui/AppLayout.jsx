@@ -2,6 +2,7 @@ import {
   CompareTable,
   FAQ,
   Feature,
+  Footer,
   Header,
   HeroSection,
   Pricing,
@@ -24,6 +25,7 @@ function AppLayout() {
       <ResourceCenter />
       <Testimonial />
       <FAQ />
+      <Footer />
     </>
   );
 }
