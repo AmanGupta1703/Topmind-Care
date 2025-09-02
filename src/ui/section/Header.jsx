@@ -1,7 +1,10 @@
+import { useShowForm } from '../../hooks/useShowForm';
 import { Button, NavItem } from '..';
 import { navigation } from '../../utils';
 
 function Header() {
+  const { onToggleFormState } = useShowForm();
+
   return (
     <header className="border-b border-stone-200/50 px-3 py-3.5">
       <div className="flex flex-wrap items-center justify-between gap-4 lg:mx-auto lg:max-w-7xl">
@@ -20,7 +23,9 @@ function Header() {
             ))}
 
             <li>
-              <Button type="primary">Start free</Button>
+              <Button onClick={onToggleFormState} type="primary">
+                Start free
+              </Button>
             </li>
           </ul>
         </nav>

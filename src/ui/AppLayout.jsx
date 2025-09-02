@@ -1,3 +1,4 @@
+import { useShowForm } from '../hooks/useShowForm';
 import {
   CompareTable,
   FAQ,
@@ -14,6 +15,8 @@ import {
 } from './';
 
 function AppLayout() {
+  const { showForm } = useShowForm();
+
   return (
     <>
       <Header />
@@ -27,7 +30,7 @@ function AppLayout() {
       <Testimonial />
       <FAQ />
       <Footer />
-      <Form />
+      {showForm && <Form />}
     </>
   );
 }
