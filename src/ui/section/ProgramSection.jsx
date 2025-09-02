@@ -9,11 +9,11 @@ function ProgramSection() {
           Pick a track or mix and match. Each program grows with your child.
         </p>
 
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-6">
           {/*  */}
           <div className="flex items-center justify-between gap-4 lg:gap-6">
-            <div className="h-96 w-1/2 rounded-xl bg-stone-200 md:h-[400px] md:w-1/3 lg:h-[600px]"></div>
-            <div className="basis-1/2 md:basis-2/3">
+            <div className="h-60 w-full rounded-xl bg-stone-200 md:h-[400px] md:w-1/3 lg:h-[600px]"></div>
+            <div className="w-full md:basis-2/3">
               <h3 className="mb-4 text-base font-semibold lg:text-2xl">
                 Little Explorers (4-6)
               </h3>
@@ -31,8 +31,8 @@ function ProgramSection() {
           </div>
 
           <div className="flex items-center justify-between gap-4 lg:gap-6">
-            <div className="order-2 h-96 w-1/2 rounded-xl bg-stone-200 md:h-[400px] md:w-1/3 lg:h-[600px]"></div>
-            <div className="order-1 basis-1/2 md:basis-2/3">
+            <div className="h-60 w-full rounded-xl bg-stone-200 md:order-2 md:h-[400px] md:w-1/3 lg:h-[600px]"></div>
+            <div className="w-full md:order-1 md:basis-2/3">
               <h3 className="mb-4 text-base font-semibold lg:text-2xl">
                 Little Explorers (4-6)
               </h3>
@@ -50,8 +50,8 @@ function ProgramSection() {
           </div>
 
           <div className="flex items-center gap-4 md:gap-6">
-            <div className="h-72 w-72 rounded-xl bg-stone-200 md:w-1/3 lg:h-80"></div>
-            <div className="basis-1/2 md:basis-2/3">
+            <div className="h-60 w-full rounded-xl bg-stone-200 md:h-72 md:w-1/3 lg:h-96"></div>
+            <div className="w-full md:basis-2/3">
               <h3 className="mb-4 text-base font-semibold lg:text-2xl">
                 Little Explorers (4-6)
               </h3>
