@@ -4,6 +4,9 @@ import Button from './components/Button';
 import WhyMinderyCard from './components/WhyMinderyCard';
 import TestimonialCard from './components/TestimonialCard';
 import FAQCard from './components/FAQCard';
+import Form from './components/Form';
+import Input from './components/Input';
+import Textarea from './components/Textarea';
 
 import Header from './section/Header';
 import HeroSection from './section/HeroSection';
@@ -25,6 +28,9 @@ export {
   WhyMinderyCard,
   TestimonialCard,
   FAQCard,
+  Form,
+  Input,
+  Textarea,
   HeroSection,
   WhyMinderyKidsSection,
   ProgramSection,

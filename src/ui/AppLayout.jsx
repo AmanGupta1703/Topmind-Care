@@ -3,6 +3,7 @@ import {
   FAQ,
   Feature,
   Footer,
+  Form,
   Header,
   HeroSection,
   Pricing,
@@ -26,6 +27,7 @@ function AppLayout() {
       <Testimonial />
       <FAQ />
       <Footer />
+      <Form />
     </>
   );
 }
